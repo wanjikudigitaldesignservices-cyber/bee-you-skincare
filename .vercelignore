@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+build
+coverage
+next-dev*.log
+vooh furnitures
+.git
